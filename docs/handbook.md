@@ -77,6 +77,7 @@ too. Otherwise the next release will bring it back.
 ## Where things are
 
 - `index.html`: the page
+- `src/recipes.ts`: the built-in recipes
 - `src/rules.ts`: the app's rules
 - `src/main.ts`: connects the rules to the page
 - `src/style.css`: how it looks
