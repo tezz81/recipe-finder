@@ -1,0 +1,36 @@
+name: Request a change
+description: Describe something you'd like the app to do. No technical knowledge needed.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public, so please leave out private information.
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like?
+      placeholder: I'd like to choose a larger text size.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      placeholder: The text is hard to read on my phone.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: How we'll know it works
+      description: List what you would do, and what you should then see.
+      placeholder: |
+        - When I choose large text and reload the page, the text is still large.
+        - If I never choose a size, the page looks the same as before.
+    validations:
+      required: true
+  - type: textarea
+    id: not-included
+    attributes:
+      label: Anything to leave out?
+      placeholder: No font choices for now.

@@ -1,0 +1,28 @@
+:root {
+  color-scheme: light dark;
+  --muted: light-dark(#555, #b5b5b5);
+  --line: light-dark(#ccc, #555);
+  --accent: light-dark(#17663a, #7ddba0);
+  --on-accent: light-dark(#fff, #10251a);
+  accent-color: var(--accent);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+  overflow-wrap: anywhere;
+}
+
+button,
+input,
+select {
+  min-height: 2.5rem;
+  font: inherit;
+}
+
+.note {
+  color: var(--muted);
+}
