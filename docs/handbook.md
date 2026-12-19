@@ -61,13 +61,13 @@ app or the test is wrong.
    `production`, then **Approve and deploy**. Choose **Reject** to stop it.
 4. GitHub publishes the tested build and confirms that the live site is serving it.
 
-The live site is https://my-app.tezz81.workers.dev.
+The live site is https://recipe-finder.tezz81.workers.dev.
 
 If you merge again before approving, the older release is cancelled and the newest one waits instead.
 
 ### How to undo a release
 
-1. In the Cloudflare dashboard, open **Workers & Pages**, then **my-app**, then **Deployments**.
+1. In the Cloudflare dashboard, open **Workers & Pages**, then **recipe-finder**, then **Deployments**.
 2. Find the last version that worked. Open its three-dot menu and choose **Rollback**.
 3. Reload the live site to check it.
 

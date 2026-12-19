@@ -1,4 +1,4 @@
-# My App
+# Recipe Finder
 
 A small web app that is checked automatically, previewed before merging and released only with the
 owner's approval.

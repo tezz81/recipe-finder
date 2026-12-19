@@ -29,7 +29,7 @@ jobs:
     # GitHub pauses here until the owner clicks Approve.
     environment:
       name: production
-      url: https://my-app.tezz81.workers.dev
+      url: https://recipe-finder.tezz81.workers.dev
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -46,4 +46,4 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           WRANGLER_SEND_METRICS: "false"
-      - run: scripts/verify-site.sh https://my-app.tezz81.workers.dev/
+      - run: scripts/verify-site.sh https://recipe-finder.tezz81.workers.dev/

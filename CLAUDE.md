@@ -1,6 +1,6 @@
 # House rules for AI
 
-My App is a small web app. The owner is not a developer. Explain things in plain English, define new terms, and say what you need from them.
+Recipe Finder is a small web app. The owner is not a developer. Explain things in plain English, define new terms, and say what you need from them.
 
 ## Building a request
 
