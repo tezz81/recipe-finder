@@ -26,3 +26,27 @@ select {
 .note {
   color: var(--muted);
 }
+
+label {
+  display: block;
+  font-weight: 600;
+}
+
+#search {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+details {
+  border-top: 1px solid var(--line);
+}
+
+summary {
+  padding: 0.75rem 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+h2 {
+  font-size: 1rem;
+}
